@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../include" \
+"../../../../../src/arg_max.sv" \
+"../../../../../src/bnn.sv" \
+"../../../../../src/conv_layer.sv" \
+"../../../../../src/dense_layer.sv" \
+"../../../../../src/dot_product.sv" \
+"../../../../../src/flatten_layer.sv" \
+"../../../../../src/pop_count.sv" \
+"../../../../hawaii.srcs/sim_1/new/bnn_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

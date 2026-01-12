@@ -1,0 +1,34 @@
+$date
+   Tue Jun 10 15:17:33 2025
+$end
+$version
+  2020.1
+$end
+$timescale
+  1ps
+$end
+$scope module tb_flatten_layer $end
+$var wire 6 ! x_flat [5:0] $end
+$var parameter 0 " X $end
+$var parameter 0 # Y $end
+$var parameter 0 $ Z $end
+$scope module uut $end
+$var wire 6 ! y [5:0] $end
+$var parameter 0 % X $end
+$var parameter 0 & Y $end
+$var parameter 0 ' Z $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+bz01z01 !
+b10 "
+b11 #
+b1 $
+b10 %
+b11 &
+b1 '
+$end
+#5000
+bz10z10 !

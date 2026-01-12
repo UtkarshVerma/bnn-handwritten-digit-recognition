@@ -1,0 +1,45 @@
+# Build outputs
+compile_commands.json
+/.cache/
+/build/
+
+# Vivado generated files
+*.jou
+*.log
+*.backup.jou
+*.backup.log
+*.str
+*.debug
+*.wdb
+*.pb
+*.dcp
+*.rpx
+.Xil/
+
+# Vivado project generated directories
+hawaii/hawaii.cache/
+hawaii/hawaii.runs/
+hawaii/hawaii.sim/sim_1/behav/xsim/xsim.dir/
+hawaii/hawaii.gen/
+hawaii/hawaii.ip_user_files/ip/
+hawaii/hawaii.ip_user_files/sim_scripts/
+
+# Vivado run status files
+*.rst
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
